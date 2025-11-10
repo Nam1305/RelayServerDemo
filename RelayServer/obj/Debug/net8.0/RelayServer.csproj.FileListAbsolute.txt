@@ -1,0 +1,14 @@
+D:\Work Space\RelayServer\RelayServer\bin\Debug\net8.0\RelayServer.exe
+D:\Work Space\RelayServer\RelayServer\bin\Debug\net8.0\RelayServer.deps.json
+D:\Work Space\RelayServer\RelayServer\bin\Debug\net8.0\RelayServer.runtimeconfig.json
+D:\Work Space\RelayServer\RelayServer\bin\Debug\net8.0\RelayServer.dll
+D:\Work Space\RelayServer\RelayServer\bin\Debug\net8.0\RelayServer.pdb
+D:\Work Space\RelayServer\RelayServer\obj\Debug\net8.0\RelayServer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Work Space\RelayServer\RelayServer\obj\Debug\net8.0\RelayServer.AssemblyInfoInputs.cache
+D:\Work Space\RelayServer\RelayServer\obj\Debug\net8.0\RelayServer.AssemblyInfo.cs
+D:\Work Space\RelayServer\RelayServer\obj\Debug\net8.0\RelayServer.csproj.CoreCompileInputs.cache
+D:\Work Space\RelayServer\RelayServer\obj\Debug\net8.0\RelayServer.dll
+D:\Work Space\RelayServer\RelayServer\obj\Debug\net8.0\refint\RelayServer.dll
+D:\Work Space\RelayServer\RelayServer\obj\Debug\net8.0\RelayServer.pdb
+D:\Work Space\RelayServer\RelayServer\obj\Debug\net8.0\RelayServer.genruntimeconfig.cache
+D:\Work Space\RelayServer\RelayServer\obj\Debug\net8.0\ref\RelayServer.dll

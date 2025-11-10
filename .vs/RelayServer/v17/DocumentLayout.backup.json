@@ -1,0 +1,68 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Work Space\\RelayServer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC5FA1D-AFDA-4A27-BEC8-8769D715D3E3}|RelayServer\\RelayServer.csproj|d:\\work space\\relayserver\\relayserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AC5FA1D-AFDA-4A27-BEC8-8769D715D3E3}|RelayServer\\RelayServer.csproj|solutionrelative:relayserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54D32860-BFC4-480A-B44E-93D6F0637E4A}|RelayClient\\RelayClient.csproj|d:\\work space\\relayserver\\relayclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54D32860-BFC4-480A-B44E-93D6F0637E4A}|RelayClient\\RelayClient.csproj|solutionrelative:relayclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AC5FA1D-AFDA-4A27-BEC8-8769D715D3E3}|RelayServer\\RelayServer.csproj|d:\\work space\\relayserver\\relayserver\\relayserver.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{5AC5FA1D-AFDA-4A27-BEC8-8769D715D3E3}|RelayServer\\RelayServer.csproj|solutionrelative:relayserver\\relayserver.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RelayServer",
+              "DocumentMoniker": "D:\\Work Space\\RelayServer\\RelayServer\\RelayServer.csproj",
+              "RelativeDocumentMoniker": "RelayServer\\RelayServer.csproj",
+              "ToolTip": "D:\\Work Space\\RelayServer\\RelayServer\\RelayServer.csproj",
+              "RelativeToolTip": "RelayServer\\RelayServer.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-05T16:41:14.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Work Space\\RelayServer\\RelayClient\\Program.cs",
+              "RelativeDocumentMoniker": "RelayClient\\Program.cs",
+              "ToolTip": "D:\\Work Space\\RelayServer\\RelayClient\\Program.cs",
+              "RelativeToolTip": "RelayClient\\Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwBkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T17:26:28.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Work Space\\RelayServer\\RelayServer\\Program.cs",
+              "RelativeDocumentMoniker": "RelayServer\\Program.cs",
+              "ToolTip": "D:\\Work Space\\RelayServer\\RelayServer\\Program.cs",
+              "RelativeToolTip": "RelayServer\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T17:23:59.444Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
